@@ -106,6 +106,8 @@ For human annotation the json files without `_paper` suffix are recommended, whi
 
 ## 🚀 The ArtCoT for Human-Aligned Aesthetic Reasoning
 
+Use the ArtCoT Python package to critique one image or compare two. [Hugging Face quick start and example](https://huggingface.co/Ruixiang/ArtCoT#example) · [Download the ArtCoT 0.1.0 wheel](https://huggingface.co/Ruixiang/ArtCoT/resolve/v0.1.0/dist/artcot-0.1.0-py3-none-any.whl)
+
 We propose ArtCoT to enhance the inference-time reasoning capability of MLLMs on aesthetic judgment. An example conversation is provided below. Detailed quantitative comparison can be found in [paper](https://dl.acm.org/doi/10.1145/3746027.3754961). The full response from MLLMs in our experiments will also be released to facilitate further research.
 ![fig_example_style](asset/artcotResult.png)
 
