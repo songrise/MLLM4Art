@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use ArtCoT or FineArtBench in your research, please cite our paper."
+title: "ArtCoT and FineArtBench"
+type: software
+
+authors:
+  - family-names: Jiang
+    given-names: Ruixiang
+  - family-names: Chen
+    given-names: Chang Wen
+
+repository-code: "https://github.com/songrise/MLLM4Art"
+
+keywords:
+  - computational aesthetics
+  - aesthetic reasoning
+  - multimodal large language models
+  - chain-of-thought
+  - aesthetic evaluation
+  - hallucination
+
+preferred-citation:
+  type: conference-paper
+  title: "Multimodal LLMs Can Reason about Aesthetics in Zero-Shot"
+  authors:
+    - family-names: Jiang
+      given-names: Ruixiang
+    - family-names: Chen
+      given-names: Chang Wen
+  year: 2025
+  month: 10
+  collection-title: "Proceedings of the 33rd ACM International Conference on Multimedia"
+  start: 6634
+  end: 6643
+  doi: "10.1145/3746027.3754961"
